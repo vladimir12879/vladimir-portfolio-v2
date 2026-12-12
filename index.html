@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://api.emailjs.com; object-src 'none'; base-uri 'self'; form-action 'self'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="./work/vd3.png" /> 
+  <meta name="description" content="Vladimir M. Reyes, graphic designer and front-end developer in Tagum City, Philippines. Branding, UI/UX and web projects." />
+  <meta name="theme-color" content="#07080d" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vladimir M. Reyes | Designer and Front-End Developer" />
+  <meta property="og:description" content="Branding, UI/UX and web projects." />
+  <title>Vladimir M. Reyes | Designer and Front-End Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5.0.3/dist/email.min.js" integrity="sha384-fVBN3OfGKDU4lDZsc0RssV/ZK08AXvHqin023KUTrDojbrGtReubBIdEZJdqx8D+" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- Cursor spotlight (full page) -->
+  <div class="spotlight" id="spotlight"></div>
+
+  <!-- Page overlay (darkening gradient) -->
+  <div class="page-overlay"></div>
+
+  <!-- Floating orbs (full page) -->
+  <div class="orb orb1"></div>
+  <div class="orb orb2"></div>
+  <div class="orb orb3"></div>
+
+  <!-- ── NAV ─────────────────────────────────────────── -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">VLAD<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" id="closeMenu" aria-label="Close menu">✕</button>
+    <ul>
+      <li><a href="#about" class="mob-link">About</a></li>
+      <li><a href="#skills" class="mob-link">Skills</a></li>
+      <li><a href="#work" class="mob-link">Work</a></li>
+      <li><a href="#contact" class="mob-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- ── HERO ─────────────────────────────────────────── -->
+  <section id="hero">
+    <div class="hero-bg-img"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="eyebrow-dot"></span> Available for freelance
+      </p>
+      <h1 class="hero-title">
+        <span class="line-wrap"><span class="reveal-line">Crafting Bold</span></span>
+        <span class="line-wrap"><span class="reveal-line delay-1">Visuals &amp;</span></span>
+        <span class="line-wrap"><span class="reveal-line delay-2">Digital Stories.</span></span>
+      </h1>
+      <p class="hero-sub reveal-fade">Graphic Designer &amp; Front-End Developer —<br>turning ideas into stunning, pixel-perfect realities.</p>
+      <div class="hero-cta reveal-fade delay-3">
+        <a href="#work" class="btn-primary" id="viewWorkBtn">View My Work</a>
+        <a href="#contact" class="btn-ghost">Let's Talk</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ─────────────────────────────────────────── -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual">
+          <div class="about-card glass-card">
+            <div class="avatar-ring">
+              <div class="avatar-initials">VD</div>
+            </div>
+            <div class="stat-pills">
+              <div class="stat-pill">
+                <span class="stat-num" data-target="30">0</span><span>+</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num" data-target="2.1">0</span><span>+</span>
+                <span class="stat-label">Years Exp.</span>
+              </div>
+              <div class="stat-pill">
+                <span class="stat-num" data-target="50">0</span><span>+</span>
+                <span class="stat-label">Happy Clients</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-badge badge1">
+            <span class="badge-icon">🎨</span>
+            <span>Graphic Design</span>
+          </div>
+          <div class="floating-badge badge2">
+            <span class="badge-icon">💻</span>
+            <span>Front-End Dev</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <div class="section-tag">About Me</div>
+          <h2>Design-Driven,<br><span class="grad-text">Code-Powered.</span></h2>
+          <p>Hi! I'm <strong>Vladimir M. Reyes</strong> — a front‑end developer with a growing passion for graphic design. While I love building clean, responsive interfaces, I've found that graphic design opens up a new creative dimension where I can continue learning, challenge myself, and grow as a well‑rounded visual creator.</p>
+          <p>Front‑end dev by trade, graphic designer by ambition. I'm moving into visual design to gain new experience, stretch my creative muscles, and grow beyond the browser — while still keeping one hand in the code.</p>
+          <div class="tool-chips">
+            <span class="chip">Photoshop</span>
+            <span class="chip">Illustrator</span>
+            <span class="chip">Figma</span>
+            <span class="chip">After Effects</span>
+            <span class="chip">InDesign</span>
+            <span class="chip">Canva</span>
+            <span class="chip">Css/HTML</span>
+            <span class="chip">Javascript/Java</span>
+          </div>
+          <a href="#contact" class="btn-primary">Get In Touch</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ─────────────────────────────────────────── -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Expertise</div>
+        <h2>Skills &amp; <span class="grad-text">Tools</span></h2>
+        <p class="section-sub">A blended creative + technical toolkit built over years of real-world projects.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <!-- Graphic Design -->
+        <div class="skill-card glass-card" id="skillDesign">
+          <div class="skill-icon-wrap" style="--clr: #b060ff">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a10 10 0 0 1 10 10H12V2z" fill="rgba(176,96,255,0.3)" stroke="none"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Graphic Design</h3>
+          <p>Brand identity, logo design, visual storytelling, print &amp; digital media, typography, and layout design.</p>
+          <div class="skill-bars">
+            <div class="bar-item"><span>Brand Identity</span><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div>
+            <div class="bar-item"><span>Typography</span><div class="bar-track"><div class="bar-fill" data-w="90"></div></div></div>
+            <div class="bar-item"><span>Illustration</span><div class="bar-track"><div class="bar-fill" data-w="80"></div></div></div>
+            <div class="bar-item"><span>Print Design</span><div class="bar-track"><div class="bar-fill" data-w="85"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Front-End Dev -->
+        <div class="skill-card glass-card" id="skillFrontend">
+          <div class="skill-icon-wrap" style="--clr: #40c8ff">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Front-End Development</h3>
+          <p>Translating designs into clean, performant code — semantic HTML, modern CSS, and interactive JavaScript.</p>
+          <div class="code-pills">
+            <div class="code-pill html"><span class="lang-dot"></span>HTML5</div>
+            <div class="code-pill css"><span class="lang-dot"></span>CSS3</div>
+            <div class="code-pill js"><span class="lang-dot"></span>JavaScript</div>
+            <div class="code-pill resp"><span class="lang-dot"></span>Responsive</div>
+            <div class="code-pill anim"><span class="lang-dot"></span>Animations</div>
+            <div class="code-pill a11y"><span class="lang-dot"></span>Accessibility</div>
+          </div>
+          <!-- mini code snippet -->
+          <div class="code-block">
+            <div class="code-dots"><span></span><span></span><span></span></div>
+            <pre><code><span class="c-key">const</span> <span class="c-var">design</span> = {
+  <span class="c-prop">passion</span>: <span class="c-str">"extreme"</span>,
+  <span class="c-prop">css</span>: <span class="c-str">"magic"</span>,
+  <span class="c-prop">pixel</span>: <span class="c-str">"perfect ✨"</span>
+};</code></pre>
+          </div>
+        </div>
+
+        <!-- UI/UX -->
+        <div class="skill-card glass-card" id="skillUI">
+          <div class="skill-icon-wrap" style="--clr: #ff6b6b">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+          </div>
+          <h3>UI / UX Design</h3>
+          <p>Wireframing, prototyping, user research, and designing interfaces that are as intuitive as they are beautiful.</p>
+          <div class="skill-bars">
+            <div class="bar-item"><span>Figma</span><div class="bar-track"><div class="bar-fill" data-w="92"></div></div></div>
+            <div class="bar-item"><span>Wireframing</span><div class="bar-track"><div class="bar-fill" data-w="85"></div></div></div>
+            <div class="bar-item"><span>Prototyping</span><div class="bar-track"><div class="bar-fill" data-w="80"></div></div></div>
+            <div class="bar-item"><span>User Research</span><div class="bar-track"><div class="bar-fill" data-w="75"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Motion & Video -->
+        <div class="skill-card glass-card" id="skillMotion">
+          <div class="skill-icon-wrap" style="--clr: #ffc94d">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+          <h3>Motion &amp; Video</h3>
+          <p>Animated graphics, motion design, video editing, and content creation for social media &amp; digital platforms.</p>
+          <div class="skill-bars">
+            <div class="bar-item"><span>After Effects</span><div class="bar-track"><div class="bar-fill" data-w="58"></div></div></div>
+            <div class="bar-item"><span>Premiere Pro</span><div class="bar-track"><div class="bar-fill" data-w="62"></div></div></div>
+            <div class="bar-item"><span>Social Content</span><div class="bar-track"><div class="bar-fill" data-w="70"></div></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WORK ─────────────────────────────────────────── -->
+  <section id="work">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Portfolio</div>
+        <h2>Selected <span class="grad-text">Work</span></h2>
+        <p class="section-sub">A snapshot of projects blending design craft with front-end precision.</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="web">Commissions</button>
+        <button class="filter-btn" data-filter="ui">UI/UX</button>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+
+        <div class="work-item" data-cat="branding">
+          <div class="work-thumb" style="background: linear-gradient(135deg,#1a0533,#6b21a8); position: relative;">
+            <div class="carousel-frame" id="neonCarouselFrame" role="button" tabindex="0" aria-label="Open project gallery">
+              <img class="myImg" id="neonCarouselImg" src="./work/for the lucky 50th cutomer.png" alt="Brand identity project" loading="lazy" /> 
+            
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">Branding</span>
+            <h3>Brand Identity</h3>
+            <p>Complete visual identity system — logo, color palette &amp; typography guide.</p>
+          </div>
+          <div class="work-hover-overlay" id="neonViewProject"><span>View Project →</span></div>
+        </div>
+
+        <div class="work-item" data-cat="web">
+          <div class="work-thumb" style="background: linear-gradient(135deg,#03111c,#0e4b6b); position: relative;">
+            <div class="carousel-frame" id="webCarouselFrame" role="button" tabindex="0" aria-label="Web project gallery">
+              <img class="item-img" id="webCarouselImg" src="./work/shet1/magazine/7.png" alt="Commission artwork" loading="lazy" />
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">Commissions</span>
+            <h3>Minimal Commission based Clients</h3>
+            <p>Pencil + digital + painted art commission with flexible pricing.</p>
+          </div>
+          <div class="work-hover-overlay" id="webViewProject"><span>View Project →</span></div>
+        </div>
+
+        <div class="work-item large" data-cat="ui">
+          <div class="work-thumb" style="background: linear-gradient(135deg,#0d1117,#1d4a3a); position: relative;">
+            <div class="carousel-frame" id="uiCarouselFrame" role="button" tabindex="0" aria-label="UI project gallery">
+              <img class="item-img" id="uiCarouselImg" src="./work/for the lucky 50th cutomer.png" alt="Mockup project" loading="lazy" />
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">Photoshop/Canva</span>
+            <h3>Mockup</h3>
+            <p>Clean mockup — component library, user flows, polished layout.</p>
+          </div>
+          <div class="work-hover-overlay" id="uiViewProject"><span>View Project →</span></div>
+        </div>
+
+        <div class="work-item large landscape" data-cat="branding">
+          <div class="work-thumb" style="background: linear-gradient(135deg,#1c0a00,#7c2d12); position: relative;">
+            <div class="carousel-frame" id="coffeeCarouselFrame" role="button" tabindex="0" aria-label="Coffee project gallery">
+              <img class="item-img" id="coffeeCarouselImg" src="./work/figma1.png" alt="Figma prototype preview" loading="lazy" />
+            </div>
+          </div>
+          <div class="work-info">
+            <span class="work-cat">UI/UX</span>
+            <h3>Figma Prototype</h3>
+            <p>Packaging design, logo &amp; full brand guidelines for an artisan roastery.</p>
+          </div>
+          <div class="work-hover-overlay" id="coffeeViewProject">
+            <a id="coffeePrototypeLink" href="https://www.figma.com/proto/4BqODrzg0HkuE9OO3AdbKU/ITPM-Figma?node-id=177-1286&p=f&t=oMjvAxt92BpiZRGj-0&scaling=contain&content-scaling=fixed&page-id=0%3A1" target="_blank" rel="noopener noreferrer">Figma Prototype 1</a>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ─────────────────────────────────────────── -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-left">
+          <div class="section-tag">Contact</div>
+          <h2>Let's Build<br><span class="grad-text">Something Great.</span></h2>
+          <p>Whether you need a bold brand, a slick website, or a creative visual — I'm ready to bring your vision to life.</p>
+          <div class="contact-links">
+            <a href="mailto:vladimirreyes564@gmail.com" class="contact-link" id="emailLink">
+              <div class="contact-link-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+              </div>
+              <span>vladimirreyes564@gmail.com</span>
+            </a>
+            <a href="tel:+639923663560" class="contact-link" id="phoneLink">
+              <div class="contact-link-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <span>09923663560</span>
+            </a>
+            <div class="contact-link" id="locationLink">
+              <div class="contact-link-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <span>Davao del Norte, Tagum City, Philippines 8100</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form class="contact-form glass-card" id="contactForm">
+            <div class="hp-field" aria-hidden="true"><label>Leave empty <input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nameInput">Name</label>
+                <input type="text" id="nameInput" name="from_name" placeholder="Your name" autocomplete="name" required maxlength="100" />
+              </div>
+              <div class="form-group">
+                <label for="emailInput">Email</label>
+                <input type="email" id="emailInput" name="from_email" placeholder="your@email.com" autocomplete="email" required maxlength="254" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subjectInput">Subject</label>
+              <input type="text" id="subjectInput" name="subject" placeholder="Project inquiry, Collaboration..." required maxlength="150" />
+            </div>
+            <div class="form-group">
+              <label for="msgInput">Message</label>
+              <textarea id="msgInput" name="message" rows="5" placeholder="Tell me about your project..." required maxlength="5000"></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+              <span>🎉 Message sent! I'll get back to you soon.</span>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────── -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="logo">VLAD<span class="dot">.</span></a>
+        <p class="footer-copy">© 2026 Vladimir M. Reyes. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#work">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+      <div class="gallery-modal" id="galleryModal" role="dialog" aria-modal="true" aria-label="Project gallery" aria-hidden="true">
+        <div class="gallery-content">
+          <button class="modal-close" id="modalClose" aria-label="Close gallery">✕</button>
+          <h3>Project gallery</h3>
+          <div class="gallery-grid" id="galleryGrid"></div>
+          <p class="gallery-tip">Pouring dedication and passion into every project.</p>
+        </div>
+      </div>
+
+      <!-- Lightbox modal for image popup -->
+      <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Full size image" aria-hidden="true">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+        <img id="lightboxImg" src="" alt="Full size image" />
+      </div>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
